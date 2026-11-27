@@ -1,0 +1,6 @@
+{
+  "name": "JOBMATE",
+  "description": "Two People, One Job — Find a compatible work partner, split weekly shifts and salary, and apply together to shared vacancies across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
